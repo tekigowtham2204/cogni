@@ -21,7 +21,7 @@ dev = ["pytest>=7"]
 cogni = "cogni.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/gowthamteki23/cogni"
+Homepage = "https://github.com/tekigowtham2204/cogni"
 
 [tool.setuptools.packages.find]
 include = ["cogni*"]

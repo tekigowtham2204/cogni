@@ -30,7 +30,7 @@ script, and export to Anki. See [`docs/RESEARCH.md`](docs/RESEARCH.md) and
 ## Install
 
 ```bash
-git clone https://github.com/gowthamteki23/cogni
+git clone https://github.com/tekigowtham2204/cogni
 cd cogni
 pip install -e .            # core, offline
 pip install -e ".[claude]"  # add the Claude generator
