@@ -1,0 +1,15 @@
+Cell Biology — study notes
+
+Photosynthesis: the process by which plants convert light energy into chemical
+energy stored in glucose.
+Mitochondria - the powerhouse of the cell, where aerobic respiration produces ATP.
+Ribosome: the cellular structure responsible for synthesizing proteins.
+
+Osmosis is the movement of water molecules across a semipermeable membrane from
+a region of low solute concentration to a region of high solute concentration.
+Diffusion is the net movement of particles from high to low concentration.
+The cell membrane is a selectively permeable barrier that controls what enters
+and leaves the cell.
+
+ATP is the primary energy currency of the cell.
+Enzymes are biological catalysts that speed up chemical reactions.
