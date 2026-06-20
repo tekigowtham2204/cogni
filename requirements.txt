@@ -1,0 +1,5 @@
+# Core library has zero runtime dependencies and runs fully offline.
+# For the optional Claude-powered generator:
+#   pip install anthropic
+# For running the test suite:
+#   pip install pytest
